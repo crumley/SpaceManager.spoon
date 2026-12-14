@@ -1,6 +1,6 @@
 -- Pure decisions about Chrome window names: which Chrome window is which
 -- Hammerspoon window, and what each should be called. No hs dependency, so
--- busted can cover it (spec/chrome_spec.lua). init.lua does the talking to
+-- plain lua can test it (test/chrome_test.lua). init.lua does the talking to
 -- Chrome and to Hammerspoon.
 --
 -- Chrome exposes a window's "given name" (Window > Name Window...) to
